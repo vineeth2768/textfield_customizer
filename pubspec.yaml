@@ -1,7 +1,8 @@
 name: textfield_customizer
 description: A customizable Flutter TextFormField widget with support for password, date, and time input along with prefix/suffix SVG icons.
 version: 1.0.0
-homepage: 
+homepage: https://github.com/vineeth2768/advanced_textfield
+repository: https://github.com/vineeth2768/advanced_textfield
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
